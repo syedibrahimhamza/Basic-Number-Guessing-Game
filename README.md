@@ -1,48 +1,34 @@
-# 🎯 Basic Number Guessing Game
+# Number Guessing Game
 
-A simple Python-based **Number Guessing Game** where the player tries to guess a randomly generated number within a limited number of attempts. The game offers three difficulty levels, provides hints after each incorrect guess, stores the player's guess history, and allows multiple rounds with a replay option.
+A terminal-based number guessing game with three difficulty levels, limited attempts, and a replay option.
 
-## ✨ Features
+## What it does
 
-* 🎮 Three difficulty levels:
+- Lets you pick a difficulty level, each with a different number range and attempt limit:
 
-  * **Easy:** Numbers from **1–50** (10 attempts)
-  * **Medium:** Numbers from **1–100** (7 attempts)
-  * **Hard:** Numbers from **1–1000** (5 attempts)
-* 🎲 Random number generation using Python's built-in `random` module.
-* 💡 Helpful hints ("Higher" or "Lower") after each incorrect guess.
-* 📝 Displays the player's guess history at the end of the game.
-* 🔄 Play Again option to start a new round.
-* 🐍 Simple and beginner-friendly Python project.
+| Level | Range | Attempts |
+|---|---|---|
+| Easy | 1–50 | 10 |
+| Medium | 1–100 | 7 |
+| Hard | 1–1000 | 5 |
 
-## 🚀 Technologies Used
+- Picks a random secret number in that range
+- Tells you after each guess whether the number is higher or lower
+- Tracks every guess you make in a session and shows your full guess history at the end
+- Lets you play again without restarting the program
 
-* Python 3
-* Built-in `random` module
+## How to run it
 
-## ▶️ How to Run
+```bash
+python game.py
+```
 
-1. Make sure Python 3 is installed on your computer.
+Pick a difficulty (1/2/3), then start guessing. The game tells you if your guess is too high or too low until you either guess correctly or run out of attempts. At the end, choose whether to play again.
 
-2. Clone this repository or download the source code.
+## What I learned building this
 
-3. Open a terminal in the project folder.
-
-4. Run the game using:
-
-   ```bash
-   python game.py
-   ```
-
-5. Choose a difficulty level and start guessing!
-
-## 📚 Learning Objectives
-
-This project demonstrates:
-
-* `while` loops
-* `if`, `elif`, and `else` statements
-* User input handling
-* Lists for storing guess history
-* Random number generation
-* Basic game logic in Python
+- Using `random.randint()` to generate a random number in a range
+- Nested `while` loops — one for "play again", one for the actual guessing attempts
+- Validating user input in a loop until a valid choice is entered
+- Using a list to store and display guess history across a single game
+- Structuring a program into clear stages: setup → gameplay → end-of-game summary
